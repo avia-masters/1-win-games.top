@@ -1,0 +1,10 @@
+User-agent: *
+Allow: /
+Disallow: /images/9Cjp2M.htm
+
+# Не индексировать страницу-заглушку, если она есть
+Disallow: /*.htm$
+
+# Основное зеркало
+Host: 1-win-games.top
+Sitemap: https://1-win-games.top/sitemap.xml
